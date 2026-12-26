@@ -1,0 +1,7 @@
+PRINT
+  NUM 1
+PRINT
+  ID y
+---
+1
+#2 runtime error: undeclared variable y

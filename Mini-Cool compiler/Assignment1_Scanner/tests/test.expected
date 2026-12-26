@@ -1,0 +1,164 @@
+#2 DEF
+#2 IDENT sum
+#2 '('
+#2 IDENT a
+#2 ','
+#2 IDENT b
+#2 ')'
+#2 '{'
+#3 RETURN
+#3 IDENT a
+#3 '+'
+#3 IDENT b
+#3 ';'
+#4 '}'
+#5 VAR
+#5 IDENT total
+#5 '='
+#5 IDENT sum
+#5 '('
+#5 INT 3
+#5 ','
+#5 INT 4
+#5 ')'
+#5 ';'
+#6 WHILE
+#6 IDENT total
+#6 '<'
+#6 INT 20
+#6 LOOP
+#7 IDENT total
+#7 '='
+#7 IDENT total
+#7 '*'
+#7 INT 2
+#7 ';'
+#8 POOL
+#9 PRINT
+#9 '('
+#9 STRING "total is "
+#9 ')'
+#9 ';'
+#10 PRINT
+#10 '('
+#10 IDENT total
+#10 ')'
+#10 ';'
+#12 VAR
+#12 DEF
+#12 RETURN
+#12 IF
+#12 THEN
+#12 ELSE
+#12 FI
+#12 WHILE
+#12 LOOP
+#12 POOL
+#12 PRINT
+#12 NOT
+#12 TRUE
+#12 FALSE
+#13 VAR
+#13 DEF
+#13 RETURN
+#13 IF
+#13 THEN
+#13 ELSE
+#13 FI
+#13 WHILE
+#13 LOOP
+#13 POOL
+#13 PRINT
+#13 NOT
+#14 VAR
+#14 DEF
+#14 RETURN
+#14 IF
+#14 THEN
+#14 ELSE
+#14 FI
+#14 WHILE
+#14 LOOP
+#14 POOL
+#14 PRINT
+#14 NOT
+#15 TRUE
+#15 TRUE
+#15 FALSE
+#15 FALSE
+#15 IDENT True
+#15 IDENT TRUE
+#15 IDENT False
+#15 IDENT FALSE
+#17 IDENT iffy
+#17 IDENT variable
+#17 IDENT _x
+#17 IDENT x1
+#17 IDENT _
+#17 IDENT printer
+#17 IDENT for
+#19 INT 0
+#19 INT 42
+#19 INT 007
+#19 FLOAT 3.14
+#19 FLOAT 0.5
+#19 INT 3
+#19 ERROR "."
+#19 ERROR "."
+#19 INT 5
+#19 INT 12
+#19 IDENT abc
+#21 '+'
+#21 '-'
+#21 '*'
+#21 '/'
+#21 '%'
+#21 '='
+#21 '=='
+#21 '!='
+#21 '<'
+#21 '<='
+#21 '>'
+#21 '>='
+#21 '('
+#21 ')'
+#21 '{'
+#21 '}'
+#21 ','
+#21 ';'
+#22 '<'
+#22 '='
+#22 '<='
+#22 '=='
+#22 '=='
+#22 '='
+#22 ERROR "!"
+#24 ERROR "#"
+#24 ERROR "@"
+#24 ERROR "$"
+#24 ERROR "&"
+#24 ERROR "."
+#24 ERROR "\"
+#24 ERROR "?"
+#26 IDENT a
+#27 IDENT b
+#27 IDENT c
+#30 IDENT d
+#31 '/'
+#31 '/'
+#32 ERROR "Unmatched */"
+#34 STRING ""
+#35 STRING "hello"
+#36 STRING "tab\t newline\n backslash\\ quote\" otherq"
+#38 STRING "spans \ntwo lines"
+#39 IDENT e
+#40 ERROR "Unterminated string constant"
+#41 IDENT f
+#42 STRING "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+#43 ERROR "String constant too long"
+#44 ERROR "String contains null character"
+#44 IDENT g
+#45 ERROR "String contains null character"
+#45 IDENT h
+#46 ERROR "String contains null character"
+#47 IDENT i

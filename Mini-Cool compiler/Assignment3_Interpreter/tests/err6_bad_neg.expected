@@ -1,0 +1,5 @@
+PRINT
+  NEG
+    STR "a"
+---
+#1 runtime error: bad operands for -

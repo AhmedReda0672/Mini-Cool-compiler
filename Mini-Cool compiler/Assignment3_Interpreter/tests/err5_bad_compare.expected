@@ -1,0 +1,6 @@
+PRINT
+  OP ==
+    STR "a"
+    STR "a"
+---
+#1 runtime error: bad operands for ==

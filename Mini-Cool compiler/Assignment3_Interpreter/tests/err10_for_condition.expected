@@ -1,0 +1,15 @@
+VAR i
+FOR
+  INIT
+    ASSIGN i
+      NUM 0
+  COND
+    STR "no"
+  STEP
+    ASSIGN i
+      OP +
+        ID i
+        NUM 1
+  BODY
+---
+#2 runtime error: condition is not a number

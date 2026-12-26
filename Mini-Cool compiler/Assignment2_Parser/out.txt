@@ -1,0 +1,17 @@
+#1 syntax error
+#3 syntax error
+ASSIGN x
+#5 ERROR "#"
+#5 syntax error
+ASSIGN x
+#7 syntax error
+ASSIGN x
+#9 syntax error
+ASSIGN x
+#11 syntax error
+ASSIGN x
+#13 ERROR "Unterminated string constant"
+#14 syntax error
+ASSIGN x
+#17 syntax error
+errors: 10

@@ -1,0 +1,6 @@
+PRINT
+  OP %
+    NUM 5
+    NUM 0
+---
+#1 runtime error: division by zero

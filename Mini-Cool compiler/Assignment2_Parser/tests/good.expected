@@ -1,0 +1,24 @@
+VAR total
+VAR empty
+ASSIGN total
+PRINT
+ASSIGN total
+PRINT
+IF
+VAR t
+PRINT
+BLOCK
+IF
+BLOCK
+PRINT
+IF
+PRINT
+BLOCK
+BLOCK
+PRINT
+IF
+IF
+VAR a
+VAR b
+VAR c
+errors: 0

@@ -1,0 +1,205 @@
+VAR total
+  NUM 0
+VAR empty
+VAR i
+VAR j
+VAR name
+  OP +
+    OP +
+      STR "Mini"
+      STR "-"
+    STR "Cool"
+PRINT
+  ID name
+PRINT
+  ID empty
+FOR
+  INIT
+    ASSIGN i
+      NUM 1
+  COND
+    OP <=
+      ID i
+      NUM 3
+  STEP
+    ASSIGN i
+      OP +
+        ID i
+        NUM 1
+  BODY
+    FOR
+      INIT
+        ASSIGN j
+          NUM 1
+      COND
+        OP <=
+          ID j
+          NUM 3
+      STEP
+        ASSIGN j
+          OP +
+            ID j
+            NUM 1
+      BODY
+        PRINT
+          OP *
+            ID i
+            ID j
+    IF
+      COND
+        OP ==
+          ID i
+          NUM 2
+      THEN
+        PRINT
+          STR "middle row"
+FOR
+  INIT
+    ASSIGN i
+      NUM 10
+  COND
+    OP <
+      ID i
+      NUM 0
+  STEP
+    ASSIGN i
+      OP +
+        ID i
+        NUM 1
+  BODY
+    PRINT
+      STR "never"
+FOR
+  INIT
+    ASSIGN i
+      NUM 0
+  COND
+    OP <
+      ID i
+      NUM 2
+  STEP
+    ASSIGN i
+      OP +
+        ID i
+        NUM 1
+  BODY
+BLOCK
+IF
+  COND
+    BOOL true
+  THEN
+  ELSE
+    PRINT
+      STR "no"
+IF
+  COND
+    BOOL false
+  THEN
+    PRINT
+      STR "no"
+  ELSE
+    PRINT
+      STR "else part"
+BLOCK
+  ASSIGN total
+    OP -
+      OP -
+        NUM 10
+        NUM 4
+      NUM 3
+  PRINT
+    ID total
+PRINT
+  OP /
+    NUM 7
+    NUM 2
+PRINT
+  OP %
+    NUM 7
+    NUM 2
+PRINT
+  OP *
+    NEG
+      NUM 2
+    NUM 3
+PRINT
+  OP +
+    NUM 1
+    OP *
+      NUM 2
+      NUM 3
+PRINT
+  OP *
+    OP +
+      NUM 1
+      NUM 2
+    NUM 3
+PRINT
+  NEG
+    NEG
+      NUM 5
+PRINT
+  OP +
+    NUM 2.5
+    NUM 0.25
+PRINT
+  OP <
+    NUM 1
+    NUM 2
+PRINT
+  OP <=
+    NUM 2
+    NUM 1
+PRINT
+  OP >
+    NUM 3
+    NUM 2
+PRINT
+  OP >=
+    NUM 3
+    NUM 4
+PRINT
+  OP ==
+    NUM 5
+    NUM 5
+PRINT
+  OP !=
+    NUM 5
+    NUM 5
+IF
+  COND
+    OP >
+      ID total
+      NUM 0
+  THEN
+    PRINT
+      STR "upper case keywords"
+---
+Mini-Cool
+0
+1
+2
+3
+2
+4
+6
+middle row
+3
+6
+9
+else part
+3
+3.5
+1
+-6
+7
+9
+5
+2.75
+1
+0
+1
+0
+1
+0
+upper case keywords

@@ -1,0 +1,18 @@
+VAR x
+BLOCK
+  ASSIGN x
+    OP *
+      OP +
+        NUM 1
+        NUM 2
+      NUM 3
+  PRINT
+    ID x
+IF
+  COND
+    OP ==
+      ID x
+      NUM 9
+  THEN
+---
+9

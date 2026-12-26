@@ -1,0 +1,2 @@
+#1 IDENT x
+#3 ERROR "EOF in comment"
